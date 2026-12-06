@@ -125,19 +125,18 @@ class ReceiverConfig(
 
     /** 投屏能力：屏幕和允许的编码尺寸都取画布尺寸（编码尺寸不超过画布）。 */
     internal fun hisightConfig(): HiSightConfig = HiSightConfig(
-        screenWidth = display.width,
-        screenHeight = display.height,
-        videoWidth = display.width,
-        videoHeight = display.height,
-        fps = display.fps,
-        dpi = display.dpi,
-        gop = display.gop,
-        bitrate = display.bitrate,
-        touchInput = touchInput,
-        keyInput = keyInput,
-        mediaKeyInput = mediaKeyInput,
-    )
-
+    screenWidth = 1280,
+    screenHeight = 720,
+    videoWidth = 1280,
+    videoHeight = 720,
+    fps = 30,
+    dpi = 160,
+    gop = 60,
+    bitrate = 6000000,
+    touchInput = touchInput,
+    keyInput = keyInput,
+    mediaKeyInput = mediaKeyInput,
+)
     /**
      * 认证握手应答里回给手机的车机信息（值都是字符串）：有线连接的连接能力取值、完整车型编号、品牌。
      * 车型和品牌来自身份资产。
